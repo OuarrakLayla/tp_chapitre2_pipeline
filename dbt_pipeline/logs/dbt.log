@@ -280,3 +280,217 @@ alter table "ventes"."main"."ventes_resume__dbt_tmp" rename to "ventes_resume"
 [0m22:52:08.516431 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000282032E0260>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028204A69070>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000282043AAF60>]}
 [0m22:52:08.517425 [debug] [MainThread]: Flushing usage events
 [0m22:52:10.095558 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:59:45.753793 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C74184500>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C7A8B03B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C7A8B22A0>]}
+
+
+============================== 22:59:45.759874 | 17ef6827-cd1d-4323-91be-2601c3d81bc3 ==============================
+[0m22:59:45.759874 [info ] [MainThread]: Running with dbt=1.11.11
+[0m22:59:45.760793 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': '.', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt test --profiles-dir .', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\Layla Ouarrak\\tp_chapitre2_pipeline\\dbt_pipeline\\logs'}
+[0m22:59:46.283538 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '17ef6827-cd1d-4323-91be-2601c3d81bc3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C7A5CF380>]}
+[0m22:59:46.438535 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '17ef6827-cd1d-4323-91be-2601c3d81bc3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C7A578E60>]}
+[0m22:59:46.442310 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m22:59:46.955279 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m22:59:47.217775 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 0 files changed.
+[0m22:59:47.217775 [debug] [MainThread]: Partial parsing: added file: dbt_pipeline://models\schema.yml
+[0m22:59:47.732774 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '17ef6827-cd1d-4323-91be-2601c3d81bc3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C7C1A01D0>]}
+[0m22:59:47.948770 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Layla Ouarrak\tp_chapitre2_pipeline\dbt_pipeline\target\manifest.json
+[0m22:59:47.952884 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Layla Ouarrak\tp_chapitre2_pipeline\dbt_pipeline\target\semantic_manifest.json
+[0m22:59:47.999574 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '17ef6827-cd1d-4323-91be-2601c3d81bc3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C7C5C0140>]}
+[0m22:59:48.000480 [info ] [MainThread]: Found 2 models, 3 data tests, 485 macros
+[0m22:59:48.001510 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '17ef6827-cd1d-4323-91be-2601c3d81bc3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C7C5E1580>]}
+[0m22:59:48.007479 [info ] [MainThread]: 
+[0m22:59:48.010506 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m22:59:48.011481 [info ] [MainThread]: 
+[0m22:59:48.014146 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m22:59:48.025478 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_ventes_main'
+[0m22:59:48.224762 [debug] [ThreadPool]: Using duckdb connection "list_ventes_main"
+[0m22:59:48.225759 [debug] [ThreadPool]: On list_ventes_main: BEGIN
+[0m22:59:48.227759 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m22:59:48.285197 [debug] [ThreadPool]: SQL status: OK in 0.057 seconds
+[0m22:59:48.285760 [debug] [ThreadPool]: Using duckdb connection "list_ventes_main"
+[0m22:59:48.285760 [debug] [ThreadPool]: On list_ventes_main: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "dbt_pipeline", "target_name": "dev", "connection_name": "list_ventes_main"} */
+select
+      'ventes' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'ventes'
+  
+[0m22:59:48.297793 [debug] [ThreadPool]: SQL status: OK in 0.010 seconds
+[0m22:59:48.299758 [debug] [ThreadPool]: On list_ventes_main: ROLLBACK
+[0m22:59:48.301759 [debug] [ThreadPool]: Failed to rollback 'list_ventes_main'
+[0m22:59:48.301759 [debug] [ThreadPool]: On list_ventes_main: Close
+[0m22:59:48.305765 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '17ef6827-cd1d-4323-91be-2601c3d81bc3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C77739820>]}
+[0m22:59:48.307762 [debug] [MainThread]: Using duckdb connection "master"
+[0m22:59:48.308892 [debug] [MainThread]: On master: BEGIN
+[0m22:59:48.309797 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m22:59:48.311760 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m22:59:48.311760 [debug] [MainThread]: On master: COMMIT
+[0m22:59:48.311760 [debug] [MainThread]: Using duckdb connection "master"
+[0m22:59:48.312924 [debug] [MainThread]: On master: COMMIT
+[0m22:59:48.314159 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m22:59:48.314758 [debug] [MainThread]: On master: Close
+[0m22:59:48.321777 [debug] [Thread-1 (]: Began running node test.dbt_pipeline.not_null_ventes_clean_produit.e7450b44b1
+[0m22:59:48.322814 [info ] [Thread-1 (]: 1 of 3 START test not_null_ventes_clean_produit ................................ [RUN]
+[0m22:59:48.325945 [debug] [Thread-1 (]: Acquiring new duckdb connection 'test.dbt_pipeline.not_null_ventes_clean_produit.e7450b44b1'
+[0m22:59:48.326780 [debug] [Thread-1 (]: Began compiling node test.dbt_pipeline.not_null_ventes_clean_produit.e7450b44b1
+[0m22:59:48.365758 [debug] [Thread-1 (]: Writing injected SQL for node "test.dbt_pipeline.not_null_ventes_clean_produit.e7450b44b1"
+[0m22:59:48.367760 [debug] [Thread-1 (]: Began executing node test.dbt_pipeline.not_null_ventes_clean_produit.e7450b44b1
+[0m22:59:48.412041 [debug] [Thread-1 (]: Writing runtime sql for node "test.dbt_pipeline.not_null_ventes_clean_produit.e7450b44b1"
+[0m22:59:48.414760 [debug] [Thread-1 (]: Using duckdb connection "test.dbt_pipeline.not_null_ventes_clean_produit.e7450b44b1"
+[0m22:59:48.415761 [debug] [Thread-1 (]: On test.dbt_pipeline.not_null_ventes_clean_produit.e7450b44b1: BEGIN
+[0m22:59:48.415761 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m22:59:48.417760 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m22:59:48.418758 [debug] [Thread-1 (]: Using duckdb connection "test.dbt_pipeline.not_null_ventes_clean_produit.e7450b44b1"
+[0m22:59:48.418758 [debug] [Thread-1 (]: On test.dbt_pipeline.not_null_ventes_clean_produit.e7450b44b1: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "dbt_pipeline", "target_name": "dev", "node_id": "test.dbt_pipeline.not_null_ventes_clean_produit.e7450b44b1"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select produit
+from "ventes"."main"."ventes_clean"
+where produit is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m22:59:48.423772 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m22:59:48.430758 [debug] [Thread-1 (]: On test.dbt_pipeline.not_null_ventes_clean_produit.e7450b44b1: ROLLBACK
+[0m22:59:48.432891 [debug] [Thread-1 (]: Failed to rollback 'test.dbt_pipeline.not_null_ventes_clean_produit.e7450b44b1'
+[0m22:59:48.433757 [debug] [Thread-1 (]: On test.dbt_pipeline.not_null_ventes_clean_produit.e7450b44b1: Close
+[0m22:59:48.434761 [info ] [Thread-1 (]: 1 of 3 PASS not_null_ventes_clean_produit ...................................... [[32mPASS[0m in 0.11s]
+[0m22:59:48.435758 [debug] [Thread-1 (]: Finished running node test.dbt_pipeline.not_null_ventes_clean_produit.e7450b44b1
+[0m22:59:48.438787 [debug] [Thread-1 (]: Began running node test.dbt_pipeline.not_null_ventes_clean_quantite.9f460671c8
+[0m22:59:48.440760 [info ] [Thread-1 (]: 2 of 3 START test not_null_ventes_clean_quantite ............................... [RUN]
+[0m22:59:48.443091 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.dbt_pipeline.not_null_ventes_clean_produit.e7450b44b1, now test.dbt_pipeline.not_null_ventes_clean_quantite.9f460671c8)
+[0m22:59:48.443759 [debug] [Thread-1 (]: Began compiling node test.dbt_pipeline.not_null_ventes_clean_quantite.9f460671c8
+[0m22:59:48.450762 [debug] [Thread-1 (]: Writing injected SQL for node "test.dbt_pipeline.not_null_ventes_clean_quantite.9f460671c8"
+[0m22:59:48.452212 [debug] [Thread-1 (]: Began executing node test.dbt_pipeline.not_null_ventes_clean_quantite.9f460671c8
+[0m22:59:48.459900 [debug] [Thread-1 (]: Writing runtime sql for node "test.dbt_pipeline.not_null_ventes_clean_quantite.9f460671c8"
+[0m22:59:48.461760 [debug] [Thread-1 (]: Using duckdb connection "test.dbt_pipeline.not_null_ventes_clean_quantite.9f460671c8"
+[0m22:59:48.462765 [debug] [Thread-1 (]: On test.dbt_pipeline.not_null_ventes_clean_quantite.9f460671c8: BEGIN
+[0m22:59:48.462765 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:59:48.464757 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:59:48.464757 [debug] [Thread-1 (]: Using duckdb connection "test.dbt_pipeline.not_null_ventes_clean_quantite.9f460671c8"
+[0m22:59:48.465761 [debug] [Thread-1 (]: On test.dbt_pipeline.not_null_ventes_clean_quantite.9f460671c8: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "dbt_pipeline", "target_name": "dev", "node_id": "test.dbt_pipeline.not_null_ventes_clean_quantite.9f460671c8"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select quantite
+from "ventes"."main"."ventes_clean"
+where quantite is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m22:59:48.467759 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:59:48.470010 [debug] [Thread-1 (]: On test.dbt_pipeline.not_null_ventes_clean_quantite.9f460671c8: ROLLBACK
+[0m22:59:48.474762 [debug] [Thread-1 (]: Failed to rollback 'test.dbt_pipeline.not_null_ventes_clean_quantite.9f460671c8'
+[0m22:59:48.476760 [debug] [Thread-1 (]: On test.dbt_pipeline.not_null_ventes_clean_quantite.9f460671c8: Close
+[0m22:59:48.478760 [info ] [Thread-1 (]: 2 of 3 PASS not_null_ventes_clean_quantite ..................................... [[32mPASS[0m in 0.04s]
+[0m22:59:48.481763 [debug] [Thread-1 (]: Finished running node test.dbt_pipeline.not_null_ventes_clean_quantite.9f460671c8
+[0m22:59:48.482763 [debug] [Thread-1 (]: Began running node test.dbt_pipeline.not_null_ventes_resume_categorie.3011a2f699
+[0m22:59:48.483822 [info ] [Thread-1 (]: 3 of 3 START test not_null_ventes_resume_categorie ............................. [RUN]
+[0m22:59:48.484958 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.dbt_pipeline.not_null_ventes_clean_quantite.9f460671c8, now test.dbt_pipeline.not_null_ventes_resume_categorie.3011a2f699)
+[0m22:59:48.485759 [debug] [Thread-1 (]: Began compiling node test.dbt_pipeline.not_null_ventes_resume_categorie.3011a2f699
+[0m22:59:48.496770 [debug] [Thread-1 (]: Writing injected SQL for node "test.dbt_pipeline.not_null_ventes_resume_categorie.3011a2f699"
+[0m22:59:48.498764 [debug] [Thread-1 (]: Began executing node test.dbt_pipeline.not_null_ventes_resume_categorie.3011a2f699
+[0m22:59:48.502761 [debug] [Thread-1 (]: Writing runtime sql for node "test.dbt_pipeline.not_null_ventes_resume_categorie.3011a2f699"
+[0m22:59:48.507760 [debug] [Thread-1 (]: Using duckdb connection "test.dbt_pipeline.not_null_ventes_resume_categorie.3011a2f699"
+[0m22:59:48.509766 [debug] [Thread-1 (]: On test.dbt_pipeline.not_null_ventes_resume_categorie.3011a2f699: BEGIN
+[0m22:59:48.511761 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:59:48.512926 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:59:48.513758 [debug] [Thread-1 (]: Using duckdb connection "test.dbt_pipeline.not_null_ventes_resume_categorie.3011a2f699"
+[0m22:59:48.514757 [debug] [Thread-1 (]: On test.dbt_pipeline.not_null_ventes_resume_categorie.3011a2f699: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "dbt_pipeline", "target_name": "dev", "node_id": "test.dbt_pipeline.not_null_ventes_resume_categorie.3011a2f699"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select categorie
+from "ventes"."main"."ventes_resume"
+where categorie is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m22:59:48.516049 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:59:48.517759 [debug] [Thread-1 (]: On test.dbt_pipeline.not_null_ventes_resume_categorie.3011a2f699: ROLLBACK
+[0m22:59:48.520762 [debug] [Thread-1 (]: Failed to rollback 'test.dbt_pipeline.not_null_ventes_resume_categorie.3011a2f699'
+[0m22:59:48.521764 [debug] [Thread-1 (]: On test.dbt_pipeline.not_null_ventes_resume_categorie.3011a2f699: Close
+[0m22:59:48.524763 [info ] [Thread-1 (]: 3 of 3 PASS not_null_ventes_resume_categorie ................................... [[32mPASS[0m in 0.04s]
+[0m22:59:48.527762 [debug] [Thread-1 (]: Finished running node test.dbt_pipeline.not_null_ventes_resume_categorie.3011a2f699
+[0m22:59:48.530762 [debug] [MainThread]: Using duckdb connection "master"
+[0m22:59:48.531765 [debug] [MainThread]: On master: BEGIN
+[0m22:59:48.531765 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m22:59:48.532916 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m22:59:48.533762 [debug] [MainThread]: On master: COMMIT
+[0m22:59:48.533762 [debug] [MainThread]: Using duckdb connection "master"
+[0m22:59:48.534763 [debug] [MainThread]: On master: COMMIT
+[0m22:59:48.535553 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m22:59:48.535761 [debug] [MainThread]: On master: Close
+[0m22:59:48.537767 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m22:59:48.538805 [debug] [MainThread]: Connection 'list_ventes_main' was properly closed.
+[0m22:59:48.539764 [debug] [MainThread]: Connection 'test.dbt_pipeline.not_null_ventes_resume_categorie.3011a2f699' was properly closed.
+[0m22:59:48.539764 [info ] [MainThread]: 
+[0m22:59:48.545760 [info ] [MainThread]: Finished running 3 data tests in 0 hours 0 minutes and 0.53 seconds (0.53s).
+[0m22:59:48.549760 [debug] [MainThread]: Command end result
+[0m22:59:48.625762 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Layla Ouarrak\tp_chapitre2_pipeline\dbt_pipeline\target\manifest.json
+[0m22:59:48.630528 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Layla Ouarrak\tp_chapitre2_pipeline\dbt_pipeline\target\semantic_manifest.json
+[0m22:59:48.645030 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Layla Ouarrak\tp_chapitre2_pipeline\dbt_pipeline\target\run_results.json
+[0m22:59:48.645759 [info ] [MainThread]: 
+[0m22:59:48.646765 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m22:59:48.649780 [info ] [MainThread]: 
+[0m22:59:48.651758 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=3
+[0m22:59:48.657766 [debug] [MainThread]: Command `dbt test` succeeded at 22:59:48.657766 after 3.21 seconds
+[0m22:59:48.659130 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C79C8B950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C79C88860>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C79C8B830>]}
+[0m22:59:48.659760 [debug] [MainThread]: Flushing usage events
+[0m22:59:50.292725 [debug] [MainThread]: An error was encountered while trying to flush usage events
